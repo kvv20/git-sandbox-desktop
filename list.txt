@@ -1,5 +1,5 @@
 Shopping list
-- milk
+- 2% milk
 - bread
 - apples
 - eggs
