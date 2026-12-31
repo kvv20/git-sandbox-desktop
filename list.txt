@@ -1,5 +1,5 @@
 Shopping list
-- milk
+- oat milk
 - bread
 - apples
 - eggs
