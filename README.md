@@ -2,4 +2,4 @@
 
 Shopping list practice repo
 
-Edited by teammate
+Edited by team-mate
