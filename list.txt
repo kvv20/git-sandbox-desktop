@@ -5,5 +5,5 @@ Shopping list
 - eggs
 - cheese
 - coffee
-- tea
+- tea 
 
