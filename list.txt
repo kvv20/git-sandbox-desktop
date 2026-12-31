@@ -1,6 +1,6 @@
 Shopping list
 - 2% milk
-- bread
+- rye bread
 - apples
 - eggs
 - cheese
