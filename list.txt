@@ -6,4 +6,4 @@ Shopping list
 - cheese
 - coffee
 - tea
-- candy
+
